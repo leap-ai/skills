@@ -3,7 +3,7 @@
   "version": "1.1.0",
   "description": "Make images, product photos, video ads, music, speech and 3D models with Leap. Connects Leap's MCP server and installs four media skills.",
   "author": {
-    "name": "Leap Labs Inc.",
+    "name": "Fuen, Inc.",
     "email": "support@mail.tryleap.ai",
     "url": "https://www.tryleap.ai"
   },
@@ -26,7 +26,7 @@
     "displayName": "Leap",
     "shortDescription": "Make images, product photos, video ads, voice and music",
     "longDescription": "Make images, product photos, video ads, voice-overs, music, sound effects and 3D models through Leap's unified media engine. Includes four skills for general media generation, product photography, video ads, and voice and music, connected to Leap's MCP server and REST API with upfront pricing and zero charge for failed runs.",
-    "developerName": "Leap Labs Inc.",
+    "developerName": "Fuen, Inc.",
     "category": "Creativity",
     "capabilities": [
       "Read",
