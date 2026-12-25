@@ -4,10 +4,10 @@
   "version": "1.1.0",
   "description": "Make images, product photos, video ads, music, speech and 3D models with Leap. Connects Leap's MCP server and installs four media skills.",
   "author": {
-    "name": "Leap Labs Inc.",
+    "name": "Fuen, Inc.",
     "email": "support@mail.tryleap.ai"
   },
-  "publisher": "LeapLabs",
+  "publisher": "Fuen, Inc.",
   "homepage": "https://www.tryleap.ai/developers",
   "repository": "https://github.com/leap-ai/skills",
   "license": "MIT",
