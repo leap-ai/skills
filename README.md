@@ -121,7 +121,7 @@ Every skill inspects the live `input_schema` first, checks the quote, shows the 
 - [Evaluation scenarios](evals/scenarios.md)
 - [Leap TypeScript SDK (`@leap-ai/sdk`)](https://github.com/leap-ai/leap-js)
 - [Leap CLI (`@leap-ai/cli`)](https://github.com/leap-ai/cli) · [Homebrew tap](https://github.com/leap-ai/homebrew-tap)
-- [Wallpapers AI (Next.js starter)](https://github.com/leap-ai/wallpapers-ai) · [Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)
+- [App Templates (Next.js studio starter)](https://github.com/leap-ai/app-templates) · [Wallpapers AI](https://github.com/leap-ai/wallpapers-ai) · [Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)
 - [Leap API docs](https://www.tryleap.ai/docs?utm_source=github&utm_medium=referral&utm_campaign=leap_skills&utm_content=readme_docs)
 - [All GitHub examples](https://www.tryleap.ai/docs/examples/github?utm_source=github&utm_medium=referral&utm_campaign=leap_skills&utm_content=readme_examples)
 - [Leap for developers](https://www.tryleap.ai/developers?utm_source=github&utm_medium=referral&utm_campaign=leap_skills&utm_content=readme_developers)
