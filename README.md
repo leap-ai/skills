@@ -4,6 +4,13 @@ Official agent skills and MCP plugin for [Leap](https://www.tryleap.ai/developer
 
 Works with **Claude Code**, **Codex**, **Cursor**, and any agent that reads `SKILL.md` files.
 
+## Real results made on Leap
+
+| `leap` (`black-forest-labs/flux-2-pro`) | `leap-product-photos` (`leap/packshot@1`) | `leap-video-ads` (`leap/product-ad@2`) |
+| :---: | :---: | :---: |
+| [![Lemon tart on a marble cafe counter, made with FLUX.2 Pro on Leap](https://gpdiatw6a9ifgvnx.public.blob.vercel-storage.com/media/drop/model-lanes/ml-flux-exploring-tart.2c59c5c4.jpg)](https://www.tryleap.ai/models/black-forest-labs/flux-2-pro?utm_source=github&utm_medium=referral&utm_campaign=leap_skills&utm_content=readme_sample_flux) | [![Hot sauce bottle in a red splash, made with Leap Packshot](https://gpdiatw6a9ifgvnx.public.blob.vercel-storage.com/media/drop/recipes-v2/packshot-02.e8f23ea8.jpg)](https://www.tryleap.ai/recipes/packshot?utm_source=github&utm_medium=referral&utm_campaign=leap_skills&utm_content=readme_sample_packshot) | [![Perfume launch reveal video ad frame, made with Leap Product Ad](https://gpdiatw6a9ifgvnx.public.blob.vercel-storage.com/media/drop/recipes-v2/product-ad-02.still.b2a78197.jpg)](https://www.tryleap.ai/recipes/product-ad?utm_source=github&utm_medium=referral&utm_campaign=leap_skills&utm_content=readme_sample_ad) |
+| *"A slice of lemon tart on a marble café counter, soft morning window light, close-up food photo"* (`4:3`) | Product photo -> `look: "splash"`, `aspect_ratio: "4:5"` | Product photo -> `style: "launch"` ([watch clip with voice-over](https://www.tryleap.ai/recipes/product-ad?utm_source=github&utm_medium=referral&utm_campaign=leap_skills&utm_content=readme_sample_ad)) |
+
 ## Install
 
 Pick one command for your agent.
