@@ -1,0 +1,16 @@
+{
+  "name": "leap-skills",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Official agent skills and MCP plugin for Leap (Claude Code, Codex, Cursor, and agentskills.io runtimes).",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "check:live": "node scripts/validate.mjs --live",
+    "test": "node --test scripts/test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

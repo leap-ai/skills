@@ -1,0 +1,32 @@
+{
+  "name": "leap",
+  "displayName": "Leap",
+  "version": "1.1.0",
+  "description": "Make images, product photos, video ads, music, speech and 3D models with Leap. Connects Leap's MCP server and installs four media skills.",
+  "author": {
+    "name": "Leap Labs Inc.",
+    "email": "support@mail.tryleap.ai",
+    "url": "https://www.tryleap.ai"
+  },
+  "homepage": "https://www.tryleap.ai/developers",
+  "repository": "https://github.com/leap-ai/skills",
+  "documentationUrl": "https://www.tryleap.ai/docs",
+  "supportUrl": "https://www.tryleap.ai/docs/support",
+  "privacyPolicyUrl": "https://app.tryleap.ai/legal/privacy",
+  "termsOfServiceUrl": "https://app.tryleap.ai/legal/terms",
+  "license": "MIT",
+  "icon": "./assets/logo.png",
+  "keywords": [
+    "image-generation",
+    "video-generation",
+    "product-photography",
+    "video-ads",
+    "text-to-speech",
+    "music",
+    "mcp",
+    "veo",
+    "kling",
+    "flux",
+    "elevenlabs"
+  ]
+}
