@@ -91,10 +91,10 @@ See the [MCP setup guide](https://www.tryleap.ai/docs/mcp/connect?utm_source=git
 
 | Skill | What it makes | Key presets and models |
 | --- | --- | --- |
-| [`leap`](skills/leap/SKILL.md) | Core workflow for images, video, audio, 3D models, transcripts, and API code | `black-forest-labs/flux-2-pro`, `google/nano-banana-2`, `google/veo-3.1-fast`, `kling/kling-3.0`, `meshy/meshy-6-text` |
-| [`leap-product-photos`](skills/leap-product-photos/SKILL.md) | Studio packshots, styled product scenes, UGC creator shots, and static social ads | `leap/product-photo@1`, `leap/packshot@1`, `leap/product-scenes@1`, `leap/ugc-creator-photo@2`, `leap/ad-pack@1` |
-| [`leap-video-ads`](skills/leap-video-ads/SKILL.md) | Product video ads with voice-over, studio motion clips, UGC video ads, and faceless clips | `leap/product-ad@2`, `leap/product-video@3`, `leap/ugc-video@4`, `leap/faceless@1`, `google/veo-3.1-fast`, `kling/kling-3.0` |
-| [`leap-voice-and-music`](skills/leap-voice-and-music/SKILL.md) | Voice-overs, expressive TTS, songs, commercial music, SFX, video soundtracks, and transcripts | `leap/voice-over@1`, `elevenlabs/eleven-v3`, `minimax/speech-2.8-hd`, `minimax/music-3`, `google/lyria-3.5`, `sonilo/sonilo-music-1.1`, `hkust/mmaudio-v2`, `elevenlabs/scribe-v2` |
+| [`leap`](skills/leap/SKILL.md) | Core workflow for images, video, audio, 3D models, transcripts, and API code | `google/nano-banana-3`, `black-forest-labs/flux-3.1-image`, `kling/kling-4.0`, `alibaba/happy-wan-prime`, `black-forest-labs/flux-3-max-video`, `meshy/meshy-7.5-text`, `tencent/hunyuan3d-3.6-text` |
+| [`leap-product-photos`](skills/leap-product-photos/SKILL.md) | Studio packshots, styled product scenes, UGC creator shots, and static social ads | `leap/product-photo@1`, `leap/packshot@1`, `leap/product-scenes@1`, `leap/ugc-creator-photo@2`, `leap/ad-pack@1`, `google/nano-banana-3` |
+| [`leap-video-ads`](skills/leap-video-ads/SKILL.md) | Product video ads with voice-over, studio motion clips, UGC video ads, and faceless clips | `leap/product-ad@2`, `leap/product-video@3`, `leap/ugc-video@4`, `leap/faceless@1`, `kling/kling-4.0`, `alibaba/happy-wan-prime`, `black-forest-labs/flux-3-max-video` |
+| [`leap-voice-and-music`](skills/leap-voice-and-music/SKILL.md) | Voice-overs, expressive TTS, songs, commercial music, SFX, video soundtracks, and transcripts | `leap/voice-over@1`, `elevenlabs/eleven-v4`, `minimax/speech-2.8-hd`, `minimax/music-3`, `google/lyria-3.5`, `elevenlabs/sound-effects-v3`, `hkust/mmaudio-v2`, `elevenlabs/scribe-v2` |
 
 ## Try a prompt
 
