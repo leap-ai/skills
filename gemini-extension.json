@@ -1,6 +1,6 @@
 {
   "name": "leap",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Make images, product photos, video ads, voice-overs and music with Leap. Connects Leap's MCP server and adds four media skills.",
   "mcpServers": {
     "leap": {
