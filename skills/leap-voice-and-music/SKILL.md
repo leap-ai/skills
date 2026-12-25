@@ -19,7 +19,7 @@ Always inspect live `status`, `pricing`, and `input_schema` via `get_model` (MCP
 | Goal | Preset or model ID | Key inputs |
 | --- | --- | --- |
 | Clean voice-over preset (fast, simple, stable) | `leap/voice-over@1` | `text`, `voice` (`Jasper`, `Iris`, `Grant`) |
-| Expressive speech with audio tags (`[laughs]`, `[whispers]`, stable) | `elevenlabs/eleven-v3` | `text`, `voice` (21 voices), `settings` |
+| Expressive speech (flagship, 21 voices) | `elevenlabs/eleven-v4` | `text`, `voice`, `settings` (`elevenlabs/eleven-v4-turbo` for lower cost) |
 | Studio speech with emotion across 30+ languages (stable) | `minimax/speech-2.8-hd` | `text`, `voice`, `settings` |
 | Lower-cost speech for high volume (stable) | `minimax/speech-2.8-turbo` | `text`, `voice`, `settings` |
 | Two-speaker scripted dialogue (`[S1]` / `[S2]`, stable) | `nari-labs/dia-1.6b` | Read live `input_schema` |
@@ -32,7 +32,7 @@ Always inspect live `status`, `pricing`, and `input_schema` via `get_model` (MCP
 | Prompt-driven or image-driven music (stable) | `google/lyria-3.5` | `prompt`, optional `images` (file IDs) |
 | Studio songs or instrumentals (30s to 240s, stable) | `elevenlabs/eleven-music-v2.5` | `prompt`, `duration` (`30`, `60`, `120`, `180`, `240`) |
 | Commercial-use background music (stable) | `sonilo/sonilo-music-1.1` | `prompt`, `duration` (`10`, `30`, `60`, `90`, `120`, `180`, `300`, or `600`) |
-| Commercial-use sound effects (stable) | `sonilo/sonilo-sfx-1.1` | `prompt`, `duration` |
+| Flagship sound effects | `elevenlabs/sound-effects-v3` | `prompt`, `duration` (`sonilo/sonilo-sfx-1.1` also available) |
 | Add timed SFX and ambience to a silent video (stable) | `hkust/mmaudio-v2` | `video` (file ID), `prompt`, `duration` (up to 30 s) |
 
 ### Transcription

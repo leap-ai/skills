@@ -6,7 +6,7 @@ description: Create product video ads, studio product motion clips, UGC presente
 
 # Leap Video Ads
 
-Turn a product photo or ad script into a finished `.mp4` ad clip using Leap's video ad presets and video models (`google/veo-3.1-fast`, `kling/kling-3.0`, and Leap's native ad presets).
+Turn a product photo or ad script into a finished `.mp4` ad clip using Leap's video ad presets and flagship video models (`kling/kling-4.0`, `alibaba/happy-wan-prime`, `black-forest-labs/flux-3-max-video`, `google/veo-3.1-fast`, and Leap's native ad presets).
 
 Do not use this skill for still product photos (use `leap-product-photos`), standalone voice or music tracks (use `leap-voice-and-music`), or general non-ad media (use `leap`).
 
@@ -20,8 +20,10 @@ Always inspect live `status`, `pricing`, and `input_schema` via `get_model` (MCP
 | Studio product motion clip (preview, 12 moves; stable: `leap/product-video@1`) | `leap/product-video@3` | `product` (file ID), `motion` (`turntable`, `light-sweep`, `push-in`, `orbit`, `crane`, `levitate`, `liquid-wrap`, `pour`, and more), `backdrop` (`own-color`, `white`, `black`), `duration` (`5`, `10`), `resolution` (`720p`, `1080p`), `audio` |
 | UGC presenter holding product and speaking line (preview) | `leap/ugc-video@4` | `product` (file ID), `line` (spoken script, 40 to 120 chars), `creator`, `age`, `skin`, `look`, `setting`, `tone`, `aspect_ratio` |
 | Faceless narrated ad or short with captions (preview, 30s or 60s) | `leap/faceless@1` | `script`, `style`, `voice`, `captions` (`none`, `bold`, `karaoke`, `clean`), `aspect_ratio`, `duration` (`30`, `60`) |
-| Custom scene or image-to-video with synced sound (stable) | `google/veo-3.1-fast` | `prompt`, optional `first_frame` (file ID), `aspect_ratio`, `duration` (`4`, `6`, `8`), `resolution`, `audio` |
-| Cinematic motion with start and end frames (stable) | `kling/kling-3.0` | `prompt`, optional `first_frame`, optional `last_frame`, `aspect_ratio`, `duration` (`5`, `10`), `audio` |
+| Flagship motion with start and end frames | `kling/kling-4.0` | `prompt`, `duration` (`5`, `10`, `15`), optional `first_frame`, optional `last_frame`, `aspect_ratio`, `resolution` (`720p`, `1080p`, `4k`) |
+| Flagship cinematic motion with audio | `alibaba/happy-wan-prime` | `prompt`, `duration` (`5`, `10`, `15`), optional `first_frame`, optional `last_frame`, `aspect_ratio`, `resolution` (`480p`, `720p`, `1080p`), `audio` |
+| Long flagship clips (5 to 20s) with audio | `black-forest-labs/flux-3-max-video` | `prompt`, `duration` (`5`..`20`), optional `first_frame`, optional `last_frame`, `aspect_ratio`, `resolution`, `audio` |
+| Lower-cost scene or image-to-video with audio | `google/veo-3.1-fast` | `prompt`, optional `first_frame` (file ID), `aspect_ratio`, `duration` (`4`, `6`, `8`), `resolution`, `audio` |
 
 ## Step-by-step workflow
 

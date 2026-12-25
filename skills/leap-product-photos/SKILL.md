@@ -21,8 +21,8 @@ Check live `status`, `pricing`, and `input_schema` via `get_model` (MCP) or `GET
 | Product in lifestyle or ad environments (preview) | `leap/product-scenes@1` | `product` (file ID), `scene` (`mix`, `home`, `origin`, `sunlit`, `landmark`, `color`, `outdoors`, `ingredients`, and more), `aspect_ratio` (`1:1`, `4:5`, `3:4`, `16:9`, `9:16`, and more), `n` |
 | Creator holding or using the product (preview; stable: `leap/ugc-creator-photo@1`) | `leap/ugc-creator-photo@2` | `product` (file ID), `shot` (`selfie`, `mirror`, `using`), `setting`, `expression`, `creator`, `persona`, `aspect_ratio` (`9:16`, `3:4`, `1:1`), `n` |
 | Paid-social static ad creatives (preview, 12 hooks) | `leap/ad-pack@1` | `product` (file ID), `angle`, `headline`, `cta`, `aspect_ratio` (`4:5`, `9:16`, `1:1`, `16:9`), `n` |
-| Custom multi-image edit or compositing (stable) | `google/nano-banana-2` | `images` (up to 6 file IDs), `prompt` |
-| Single-photo edit by custom instruction (stable) | `black-forest-labs/flux-kontext-pro` | `images` (file ID), `prompt` |
+| Custom multi-image edit or compositing (flagship) | `google/nano-banana-3` | `images` (file IDs), `prompt`, `aspect_ratio` |
+| Fast flagship image generation and editing | `black-forest-labs/flux-3.1-image` | `images` (file IDs), `prompt`, `aspect_ratio` |
 
 ## Step-by-step workflow
 
