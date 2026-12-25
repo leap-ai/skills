@@ -46,6 +46,28 @@ test("validator catches planted secrets, .env files, broken links, and bad front
   }
 });
 
+test("validator catches a Gemini CLI extension that drifts from the other manifests", () => {
+  const scratch = mkdtempSync(join(tmpdir(), "leap-skills-gemini-"));
+  try {
+    cpSync(ROOT, scratch, {
+      recursive: true,
+      filter: (src) => !src.includes("/.git"),
+    });
+    const manifestPath = join(scratch, "gemini-extension.json");
+    const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
+    manifest.version = "0.0.1";
+    manifest.mcpServers.leap.url = "https://example.com/mcp";
+    manifest.settings[0].sensitive = false;
+    writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
+    const res = validateRepo(scratch);
+    assert.ok(res.errors.some((e) => e.includes("Manifest versions drifted")));
+    assert.ok(res.errors.some((e) => e.includes("gemini-extension.json must declare mcpServers.leap")));
+    assert.ok(res.errors.some((e) => e.includes("LEAP_API_KEY as a sensitive setting")));
+  } finally {
+    rmSync(scratch, { recursive: true, force: true });
+  }
+});
+
 test("frontmatter parser handles multiline descriptions and rejects invalid lines", () => {
   assert.equal(parseFrontmatter("# No frontmatter"), null);
   assert.equal(parseFrontmatter("---\nnot valid yaml line\n---\n"), null);

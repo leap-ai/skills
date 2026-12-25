@@ -1,0 +1,22 @@
+{
+  "name": "leap",
+  "version": "1.1.0",
+  "description": "Make images, product photos, video ads, voice-overs and music with Leap. Connects Leap's MCP server and adds four media skills.",
+  "mcpServers": {
+    "leap": {
+      "type": "http",
+      "url": "https://app.tryleap.ai/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${LEAP_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Leap API key",
+      "description": "Your Leap API key. Create a key at https://app.tryleap.ai/go/api. A key uses paid credit.",
+      "envVar": "LEAP_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
