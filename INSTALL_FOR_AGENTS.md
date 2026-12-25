@@ -36,6 +36,14 @@ Follow the steps below to install `leap-ai/skills` non-interactively for your ru
   codex plugin add leap@leap
   ```
 
+- **Gemini CLI extension (installs all 4 skills and registers the Leap MCP server):**
+
+  ```sh
+  gemini extensions install https://github.com/leap-ai/skills --consent --skip-settings
+  ```
+
+  Then ask the user to run `gemini extensions config leap`. The command asks for a Leap API key, and Gemini CLI keeps the key in the system keychain.
+
 - **Cursor (skills only):**
 
   ```sh
@@ -53,7 +61,7 @@ Confirm these four `SKILL.md` files exist in your agent's skills folder:
 
 ## 3. Connect Leap
 
-If you installed the Claude Code or Codex plugin above, the Leap MCP server is already registered — skip manual `mcp add` and sign in when prompted.
+If you installed the Claude Code or Codex plugin above, the Leap MCP server is already registered — skip manual `mcp add` and sign in when prompted. The Gemini CLI extension registers the server too, and it connects with the API key from its settings.
 
 Otherwise, choose one connection path:
 

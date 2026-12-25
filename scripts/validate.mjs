@@ -119,6 +119,7 @@ export function validateRepo(root = ROOT) {
     ".agents/plugins/marketplace.json",
     ".codex-plugin/plugin.json",
     ".cursor-plugin/plugin.json",
+    "gemini-extension.json",
     "package.json",
   ];
   const parsed = {};
@@ -140,6 +141,7 @@ export function validateRepo(root = ROOT) {
     [".claude-plugin/plugin.json", parsed[".claude-plugin/plugin.json"]?.version],
     [".codex-plugin/plugin.json", parsed[".codex-plugin/plugin.json"]?.version],
     [".cursor-plugin/plugin.json", parsed[".cursor-plugin/plugin.json"]?.version],
+    ["gemini-extension.json", parsed["gemini-extension.json"]?.version],
     ["package.json", parsed["package.json"]?.version],
   ];
   for (const [file, ver] of versionFields) {
@@ -200,6 +202,27 @@ export function validateRepo(root = ROOT) {
   ) {
     errors.push(
       `.cursor-plugin/plugin.json must declare mcpServers.leap with url "${MCP_URL}" and Bearer LEAP_API_KEY header`,
+    );
+  }
+
+  // Gemini CLI has no browser sign-in for Leap, so the extension asks for a
+  // key as a sensitive setting and sends it in the header.
+  const geminiLeap = parsed["gemini-extension.json"]?.mcpServers?.leap;
+  if (
+    geminiLeap?.type !== "http" ||
+    geminiLeap?.url !== MCP_URL ||
+    geminiLeap?.headers?.Authorization !== "Bearer ${LEAP_API_KEY}"
+  ) {
+    errors.push(
+      `gemini-extension.json must declare mcpServers.leap with type "http", url "${MCP_URL}" and Bearer LEAP_API_KEY header`,
+    );
+  }
+  const geminiKey = (parsed["gemini-extension.json"]?.settings || []).find(
+    (setting) => setting.envVar === "LEAP_API_KEY",
+  );
+  if (geminiKey?.sensitive !== true) {
+    errors.push(
+      `gemini-extension.json must declare LEAP_API_KEY as a sensitive setting`,
     );
   }
 

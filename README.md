@@ -2,7 +2,7 @@
 
 Official agent skills and MCP plugin for [Leap](https://www.tryleap.ai/developers?utm_source=github&utm_medium=referral&utm_campaign=leap_skills&utm_content=readme_hero). Make images, product photos, video ads, voice-overs, music, sound effects, 3D models, and transcripts from one account and one balance.
 
-Works with **Claude Code**, **Codex**, **Cursor**, and any agent that reads `SKILL.md` files.
+Works with **Claude Code**, **Codex**, **Cursor**, **Gemini CLI**, and any agent that reads `SKILL.md` files.
 
 ## Real results made on Leap
 
@@ -56,6 +56,14 @@ codex plugin marketplace add leap-ai/skills
 codex plugin add leap@leap
 ```
 
+### Gemini CLI extension (skills + Leap MCP server)
+
+```sh
+gemini extensions install https://github.com/leap-ai/skills
+```
+
+Gemini CLI cannot sign in with your Leap account yet, so the extension uses an API key. Gemini CLI asks for the key when you install the extension. To set the key later, run `gemini extensions config leap`.
+
 ### Cursor
 
 Install the skills into your Cursor folder:
@@ -84,7 +92,7 @@ See the [MCP setup guide](https://www.tryleap.ai/docs/mcp/connect?utm_source=git
 ## Connect your Leap account
 
 - **MCP OAuth (Claude Code and Codex):** If you installed the plugin above, Leap's MCP server (`https://app.tryleap.ai/api/mcp`) is already registered — skip manual `mcp add` and sign in when prompted.
-- **API key (Cursor, REST scripts, or headless runs):** [Create a Leap API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_skills&utm_content=readme_key) and export `LEAP_API_KEY` in your shell. API keys require paid credit on the workspace. Never commit keys to a repository.
+- **API key (Cursor, Gemini CLI, REST scripts, or headless runs):** [Create a Leap API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_skills&utm_content=readme_key) and export `LEAP_API_KEY` in your shell. API keys require paid credit on the workspace. Never commit keys to a repository.
 - **Free schema checks:** Every skill can read live models, input schemas, and pricing rates from `https://api.tryleap.ai/v1/public/models` without a key.
 
 ## Included skills
